@@ -1,0 +1,20 @@
+# Bygg- og artefaktmapper
+build/
+bin/
+*.dir/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# JUCE-undermappen (folk kan klone JUCE selv)
+JUCE/
+
+# Kompilerte binærfiler og midlertidige filer
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
